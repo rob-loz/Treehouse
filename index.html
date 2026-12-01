@@ -33,6 +33,11 @@
   .tog{background:#ffffffaa}
   #hint{font-size:11px;color:var(--muted);text-align:center;margin-top:6px}
 </style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#2f6f6a">
 </head>
 <body>
 <canvas id="c"></canvas>
@@ -918,5 +923,6 @@ function loop(now){
 requestAnimationFrame(loop);
 })();
 </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
 </body>
 </html>
